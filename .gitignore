@@ -1,17 +1,21 @@
 # Root
-.env
 *.log
 *.tmp
+.env
 .vscode/
 .idea/
 
-# Backend (.NET)
-Backend/bin/
-Backend/obj/
+# Node (Angular)
+**/node_modules/
+**/dist/
+**/.angular/cache/
+
+# .NET
+**/bin/
+**/obj/
 *.user
 *.suo
 
-# Frontend (Angular)
-Frontend/node_modules/
-Frontend/dist/
-Frontend/.env
+# OS files
+Thumbs.db
+.DS_Store
